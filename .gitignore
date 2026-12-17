@@ -1,0 +1,36 @@
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python önbellek ve derleme dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Sanal ortamlar (Conda / venv)
+.venv/
+venv/
+env/
+.conda/
+
+# Veri seti ve arşiv dosyaları (kod doğrudan UCI'den çektiği için)
+*.zip
+data/
+micromass/
+
+# İşletim sistemi dosyaları (macOS / Windows)
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# IDE ayarları (VS Code / PyCharm)
+.vscode/
+.idea/
+
+# Ortam değişkenleri ve geçici dosyalar
+.env
+*.log
